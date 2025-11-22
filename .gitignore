@@ -1,0 +1,106 @@
+############################################
+# OS / Editor
+############################################
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# VSCode
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+############################################
+# Node / React (Frontend)
+############################################
+node_modules/
+dist/
+build/
+.cache/
+.npm/
+.yarn/
+.pnp/
+.pnp.js
+
+# React environment variables
+.env.development.local
+.env.test.local
+.env.production.local
+.env.local
+
+############################################
+# Laravel (Backend)
+############################################
+
+# Laravel compiled files
+/vendor/
+composer.lock
+composer.phar
+
+# Laravel environment
+.env
+.env.backup
+.env.example.local
+.phpunit.result.cache
+
+# Laravel cache & logs
+storage/*.key
+storage/logs/*.log
+storage/app/public/*
+storage/framework/cache/data/*
+storage/framework/sessions/*
+storage/framework/views/*
+storage/debugbar/*
+
+# Laravel Mix / Vite
+public/hot
+public/storage
+public/build
+public/js/*.map
+public/css/*.map
+
+# Laravel Nova
+nova-components/
+
+# IDE Helper
+_ide_helper.php
+_ide_helper_models.php
+.phpstorm.meta.php
+
+############################################
+# PHP & Composer
+############################################
+/vendor/
+/composer.lock
+*.phar
+
+############################################
+# PHPUnit & Testing
+############################################
+/coverage/
+.phpunit.result.cache
+
+############################################
+# IDE / Tools
+############################################
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swm
+
+############################################
+# Logs
+############################################
+*.log
+
+############################################
+# Misc
+############################################
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
